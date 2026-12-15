@@ -1,0 +1,6 @@
+{
+  "name": "ConnectX",
+  "description": "Connect. Collaborate. Create. A full-stack social collaboration platform with real-time messaging, WebRTC voice and video calls, Gemini AI Studio, and OAuth integrations.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
